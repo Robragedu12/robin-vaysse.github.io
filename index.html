@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Robin Vaysse — Développeur | BUT Informatique</title>
+<title>Robin Vaysse — Développeur | L3 Informatique</title>
+<meta name="description" content="Portfolio de Robin Vaysse, étudiant en Licence 3 Informatique à l'INU Champollion (Albi), diplômé d'un BUT Informatique 2e année à l'IUT de Rodez.">
+<script type="8abed845ec13fd23267246d0-text/javascript">document.documentElement.classList.add("js");</script>
 <style>
 :root{
   --bg:#0b0f1a;--bg2:#111827;--card:#151c2e;--border:#24304a;
@@ -22,13 +24,11 @@ section{padding:100px 0}
 .section-sub{color:var(--muted);margin-bottom:50px;max-width:650px}
 .mono{font-family:'Consolas','Courier New',monospace}
 
-/* Background */
 #bg-canvas{position:fixed;inset:0;z-index:-1;opacity:.55}
 .glow{position:fixed;width:500px;height:500px;border-radius:50%;filter:blur(120px);z-index:-1;opacity:.18}
 .glow.g1{background:var(--accent);top:-150px;left:-150px}
 .glow.g2{background:var(--accent2);bottom:-200px;right:-150px}
 
-/* Nav */
 nav{position:fixed;top:0;width:100%;z-index:100;transition:.3s}
 nav.scrolled{background:rgba(11,15,26,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
 .nav-inner{display:flex;justify-content:space-between;align-items:center;height:70px}
@@ -41,7 +41,6 @@ nav.scrolled{background:rgba(11,15,26,.85);backdrop-filter:blur(12px);border-bot
 .nav-links a:hover::after,.nav-links a.active::after{width:100%}
 .burger{display:none;background:none;border:none;color:var(--text);font-size:1.6rem;cursor:pointer}
 
-/* Hero */
 #hero{min-height:100vh;display:flex;align-items:center;padding-top:70px}
 .hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:center}
 .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--border);border-radius:50px;font-size:.85rem;color:var(--muted);background:rgba(21,28,46,.6);margin-bottom:22px}
@@ -73,27 +72,39 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--acc
 .stat b{display:block;font-size:2rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat small{color:var(--muted)}
 
-/* About */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px;transition:.3s}
 .card:hover{border-color:rgba(56,189,248,.4)}
 .card h3{margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.card p.m{color:var(--muted)}
 .info-list{list-style:none}
-.info-list li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--border);gap:10px}
+.info-list li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--border);gap:10px;text-align:right}
 .info-list li:last-child{border:none}
-.info-list span{color:var(--muted)}
+.info-list span{color:var(--muted);text-align:left}
 
-/* Timeline */
+/* Formation L3 */
+.l3-hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,rgba(167,139,250,.1),rgba(244,114,182,.08));border:1px solid var(--border);border-radius:24px;padding:34px;margin-bottom:30px}
+.l3-hero .big{font-size:4.2rem}
+.l3-hero h3{font-size:1.5rem;margin-bottom:6px}
+.l3-hero p{color:var(--muted)}
+.pill{display:inline-block;font-size:.78rem;padding:4px 12px;border-radius:50px;background:rgba(74,222,128,.12);color:var(--c4);font-weight:600;margin-bottom:10px}
+.l3-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.l3-grid .card ul{list-style:none;color:var(--muted);font-size:.93rem}
+.l3-grid .card ul li{padding:6px 0 6px 18px;position:relative}
+.l3-grid .card ul li::before{content:'▸';position:absolute;left:0;color:var(--accent2)}
+.note{margin-top:22px;color:var(--muted);font-size:.85rem;font-style:italic}
+
 .timeline{position:relative;margin-left:20px}
 .timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(var(--accent),var(--accent2),transparent)}
 .tl-item{position:relative;padding-left:40px;margin-bottom:38px}
 .tl-item::before{content:'';position:absolute;left:-7px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
 .tl-item.highlight::before{border-color:var(--accent3);box-shadow:0 0 14px var(--accent3)}
+.tl-item.now::before{border-color:var(--c4);box-shadow:0 0 14px var(--c4)}
 .tl-date{font-size:.85rem;color:var(--accent);font-weight:600}
 .tl-item h4{font-size:1.15rem;margin:4px 0}
 .tl-item p{color:var(--muted);font-size:.95rem}
+.now-tag{font-size:.7rem;padding:2px 8px;border-radius:50px;background:rgba(74,222,128,.15);color:var(--c4);margin-left:8px;vertical-align:middle}
 
-/* Projects */
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
 .filter{padding:8px 18px;border-radius:50px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:.2s;font-size:.9rem}
 .filter.active,.filter:hover{background:var(--accent);color:#0b0f1a;border-color:var(--accent)}
@@ -111,7 +122,6 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--acc
 .tag{font-size:.75rem;padding:4px 10px;border-radius:6px;background:rgba(56,189,248,.1);color:var(--accent);border:1px solid rgba(56,189,248,.25)}
 .p-more{margin-top:16px;color:var(--accent2);font-size:.88rem;font-weight:600}
 
-/* Modal */
 .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:200;padding:20px}
 .modal-bg.open{display:flex;animation:fade .25s}
 @keyframes fade{from{opacity:0}}
@@ -124,14 +134,12 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--acc
 .modal ul li{margin-bottom:5px}
 .modal .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 
-/* Skills */
 .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
 .skill-cat h3{font-size:1.05rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{padding:7px 13px;border-radius:10px;background:var(--bg2);border:1px solid var(--border);font-size:.87rem;transition:.2s}
 .chip:hover{border-color:var(--accent2);color:var(--accent2);transform:translateY(-2px)}
 
-/* Compétences BUT */
 .comp-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
 .comp-tab{padding:10px 16px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;font-size:.88rem;transition:.2s;display:flex;align-items:center;gap:8px}
 .comp-tab i{width:10px;height:10px;border-radius:50%;display:inline-block}
@@ -157,25 +165,24 @@ h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--acc
 .ac-detail strong{color:var(--text)}
 .ac-detail p{margin-bottom:8px}
 
-/* Extra */
 .extra{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,rgba(56,189,248,.08),rgba(167,139,250,.08));border:1px solid var(--border);border-radius:24px;padding:40px}
 .extra .big{font-size:5rem}
 .extra h3{font-size:1.5rem;margin-bottom:10px}
 .extra p{color:var(--muted)}
 
-/* Contact */
 #contact{text-align:center}
-.contact-box{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:60px 30px;position:relative;overflow:hidden}
-.contact-box::before{content:'';position:absolute;inset:-2px;background:conic-gradient(from 0deg,var(--accent),var(--accent2),var(--accent3),var(--accent));z-index:-1;border-radius:24px;animation:spin 6s linear infinite;opacity:.4}
+.contact-box{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:60px 30px;position:relative;overflow:hidden;isolation:isolate}
+.contact-box::before{content:'';position:absolute;inset:-50%;background:conic-gradient(from 0deg,var(--accent),var(--accent2),var(--accent3),var(--accent));z-index:-2;animation:spin 6s linear infinite;opacity:.35}
+.contact-box::after{content:'';position:absolute;inset:2px;background:var(--card);border-radius:22px;z-index:-1}
 @keyframes spin{to{transform:rotate(360deg)}}
 .contact-box h2{font-size:2.3rem;margin-bottom:14px}
 .contact-box p{color:var(--muted);max-width:560px;margin:0 auto 30px}
 .btns.center{justify-content:center}
 footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--border)}
 
-/* Reveal */
-.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
-.reveal.visible{opacity:1;transform:none}
+/* Les éléments ne sont cachés que si le JavaScript fonctionne */
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.js .reveal.visible{opacity:1;transform:none}
 
 #toTop{position:fixed;bottom:24px;right:24px;width:46px;height:46px;border-radius:50%;background:var(--accent);color:#0b0f1a;border:none;font-size:1.3rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:90}
 #toTop.show{opacity:1;pointer-events:auto}
@@ -187,7 +194,7 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
   .nav-links{position:fixed;top:70px;right:0;flex-direction:column;background:var(--bg2);padding:30px;width:240px;height:calc(100vh - 70px);transform:translateX(100%);transition:.3s;border-left:1px solid var(--border)}
   .nav-links.open{transform:none}
   .burger{display:block}
-  .extra{grid-template-columns:1fr;text-align:center}
+  .extra,.l3-hero{grid-template-columns:1fr;text-align:center}
   section{padding:80px 0}
 }
 </style>
@@ -201,6 +208,7 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
     <a href="#hero" class="logo">&lt;Robin<b>.V</b> /&gt;</a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">À propos</a></li>
+      <li><a href="#formation">Formation</a></li>
       <li><a href="#parcours">Parcours</a></li>
       <li><a href="#projets">Projets</a></li>
       <li><a href="#skills">Stack</a></li>
@@ -216,13 +224,13 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
   <div class="container">
     <div class="hero-grid">
       <div>
-        <div class="badge"><span class="dot"></span>Disponible pour une mission du 20 juillet au 14 août</div>
+        <div class="badge"><span class="dot"></span>En L3 Informatique · ouvert aux opportunités</div>
         <h1>Salut, moi c'est<br><span class="grad">Robin Vaysse</span></h1>
-        <div class="typed"><span id="typed"></span><span class="cursor">&nbsp;</span></div>
-        <p class="hero-desc">Étudiant en 2ᵉ année de BUT Informatique (parcours Management du SI) à l'IUT de Rodez. Je conçois des applications Java, PHP et C# — du réseau chiffré à la data-visualisation, en passant par les API et le déploiement en production.</p>
+        <div class="typed"><span id="typed">Étudiant en L3 Informatique</span><span class="cursor">&nbsp;</span></div>
+        <p class="hero-desc">Étudiant en Licence 3 Informatique à l'INU Champollion d'Albi, après deux années de BUT Informatique à l'IUT de Rodez. Je conçois des applications Java, PHP et C#, du réseau chiffré à la data-visualisation, en passant par les API et le déploiement en production.</p>
         <div class="btns">
           <a href="#projets" class="btn btn-primary">Voir mes projets →</a>
-          <a href="https://github.com/robin-vaysse" target="_blank" class="btn btn-ghost">GitHub</a>
+          <a href="https://github.com/robin-vaysse" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
         </div>
       </div>
       <div class="terminal">
@@ -231,10 +239,10 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
       </div>
     </div>
     <div class="stats reveal">
-      <div class="stat"><b data-count="5">0</b><small>projets majeurs</small></div>
-      <div class="stat"><b data-count="6">0</b><small>langages maîtrisés</small></div>
-      <div class="stat"><b data-count="20">0</b><small>outils &amp; frameworks</small></div>
-      <div class="stat"><b data-count="3">0</b><small>mois de stage</small></div>
+      <div class="stat"><b data-count="5">5</b><small>projets majeurs</small></div>
+      <div class="stat"><b data-count="6">6</b><small>langages pratiqués</small></div>
+      <div class="stat"><b data-count="20">20+</b><small>outils &amp; frameworks</small></div>
+      <div class="stat"><b data-count="3">3</b><small>mois de stage</small></div>
     </div>
   </div>
 </section>
@@ -247,14 +255,15 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
     <div class="about-grid">
       <div class="card reveal">
         <h3>👋 Qui suis-je ?</h3>
-        <p style="color:var(--muted);margin-bottom:14px">J'ai 19 ans et je me forme au développement depuis mon BAC STI2D option SIN. En deuxième année de BUT, j'ai travaillé sur des projets très différents : une application Java avec transfert réseau chiffré, une application web de gestion d'association, un tableau de bord commercial branché sur l'API Dolibarr et une IA Min-Max pour le Puissance 4.</p>
-        <p style="color:var(--muted)">Ce qui me plaît : transformer un vrai besoin métier en une application claire, testée et déployée. J'ai aussi pris de plus en plus de place dans le suivi et le management de projet en méthode Agile.</p>
+        <p class="m" style="margin-bottom:14px">Après un BAC STI2D option SIN et deux années de BUT Informatique à l'IUT de Rodez, je poursuis en Licence 3 Informatique à l'INU Champollion d'Albi pour renforcer mes bases théoriques : algorithmique, mathématiques, complexité et graphes.</p>
+        <p class="m" style="margin-bottom:14px">En BUT, j'ai travaillé sur des projets très différents : une application Java avec transfert réseau chiffré, une application web de gestion d'association, un tableau de bord commercial branché sur l'API Dolibarr, une IA Min-Max pour le Puissance 4, puis un stage en C# chez DOXALLIA.</p>
+        <p class="m">Ce qui me plaît : transformer un vrai besoin métier en une application claire, testée et déployée.</p>
       </div>
       <div class="card reveal">
         <h3>📌 En bref</h3>
         <ul class="info-list">
-          <li><span>Formation</span>BUT Informatique — IUT Rodez</li>
-          <li><span>Parcours</span>Management du SI</li>
+          <li><span>Formation actuelle</span>L3 Informatique, INU Champollion (Albi)</li>
+          <li><span>Avant</span>BUT Informatique 2ᵉ année, IUT Rodez</li>
           <li><span>Stage</span>DOXALLIA (avr.–juin 2026)</li>
           <li><span>Anglais</span>B2+</li>
           <li><span>OS</span>Windows, Linux</li>
@@ -266,12 +275,42 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
   </div>
 </section>
 
+<!-- FORMATION L3 -->
+<section id="formation">
+  <div class="container">
+    <h2 class="section-title reveal">Formation <span>actuelle</span></h2>
+    <p class="section-sub reveal">Une licence qui complète mon profil pratique de BUT avec des bases théoriques solides.</p>
+    <div class="l3-hero reveal">
+      <div class="big">🎓</div>
+      <div>
+        <span class="pill">● En cours · 2026–2027</span>
+        <h3>Licence 3 Informatique — INU Champollion, Albi</h3>
+        <p>Une formation équilibrée entre programmation, informatique générale, informatique théorique et mathématiques, avec une orientation au choix en Intelligence artificielle ou en Technologies du Web.</p>
+      </div>
+    </div>
+    <div class="l3-grid">
+      <div class="card reveal"><h3>💻 Programmation</h3><ul><li>Python</li><li>Java</li><li>CamL (programmation fonctionnelle)</li></ul></div>
+      <div class="card reveal"><h3>🖥️ Informatique générale</h3><ul><li>Architecture des ordinateurs</li><li>Systèmes d'exploitation</li><li>Réseaux</li><li>Bases de données</li></ul></div>
+      <div class="card reveal"><h3>🧠 Informatique théorique</h3><ul><li>Types de données et types abstraits algébriques</li><li>Complexité algorithmique</li><li>Théorie des graphes</li></ul></div>
+      <div class="card reveal"><h3>🧭 Orientations (12 ECTS)</h3><ul><li>Intelligence artificielle</li><li>ou Technologies du Web</li></ul></div>
+      <div class="card reveal"><h3>📐 Mathématiques</h3><ul><li>Mathématiques générales</li><li>Mathématiques pour l'informatique</li></ul></div>
+      <div class="card reveal"><h3>🌍 Langues</h3><ul><li>Anglais à chaque semestre</li></ul></div>
+    </div>
+    <p class="note reveal">Programme indicatif basé sur la présentation officielle de la licence.</p>
+  </div>
+</section>
+
 <!-- PARCOURS -->
 <section id="parcours">
   <div class="container">
     <h2 class="section-title reveal">Mon <span>parcours</span></h2>
     <p class="section-sub reveal">Formation, projets tutorés et expérience professionnelle.</p>
     <div class="timeline">
+      <div class="tl-item now reveal">
+        <div class="tl-date">2026 → 2027</div>
+        <h4>Licence 3 Informatique — INU Champollion, Albi <span class="now-tag">En cours</span></h4>
+        <p>Programmation (Python, Java, CamL), systèmes, réseaux, bases de données, complexité, graphes et mathématiques.</p>
+      </div>
       <div class="tl-item highlight reveal">
         <div class="tl-date">Avril → Juin 2026</div>
         <h4>Stage — DOXALLIA</h4>
@@ -293,13 +332,9 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
         <p>Deux applications en parallèle : un jeu d'entraînement au secourisme avec réseau chiffré, et une application web de gestion d'association.</p>
       </div>
       <div class="tl-item reveal">
-        <div class="tl-date">2025 → 2026</div>
-        <h4>BUT Informatique 2ᵉ année — IUT Rodez</h4>
+        <div class="tl-date">2024 → 2026</div>
+        <h4>BUT Informatique 1ʳᵉ et 2ᵉ année — IUT Rodez</h4>
         <p>Parcours Management du Système d'Information.</p>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-date">2024 → 2025</div>
-        <h4>BUT Informatique 1ʳᵉ année — IUT Rodez</h4>
       </div>
       <div class="tl-item reveal">
         <div class="tl-date">2024</div>
@@ -334,9 +369,9 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
 <section id="skills">
   <div class="container">
     <h2 class="section-title reveal">Ma <span>stack</span></h2>
-    <p class="section-sub reveal">Langages, frameworks et outils utilisés dans mes projets.</p>
+    <p class="section-sub reveal">Langages, frameworks et outils utilisés dans mes projets et ma formation.</p>
     <div class="skills-grid">
-      <div class="card skill-cat reveal"><h3>💻 Langages</h3><div class="chips"><span class="chip">Java</span><span class="chip">C#</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span><span class="chip">SQL</span><span class="chip">UML</span><span class="chip">Arduino</span></div></div>
+      <div class="card skill-cat reveal"><h3>💻 Langages</h3><div class="chips"><span class="chip">Java</span><span class="chip">C#</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span><span class="chip">SQL</span><span class="chip">CamL</span><span class="chip">UML</span><span class="chip">Arduino</span></div></div>
       <div class="card skill-cat reveal"><h3>🧩 Frameworks &amp; libs</h3><div class="chips"><span class="chip">JavaFX</span><span class="chip">SceneBuilder</span><span class="chip">YASMF</span><span class="chip">Bootstrap</span><span class="chip">Chart.js</span><span class="chip">DomPDF</span><span class="chip">Composer</span></div></div>
       <div class="card skill-cat reveal"><h3>🧪 Qualité &amp; tests</h3><div class="chips"><span class="chip">JUnit</span><span class="chip">PHPUnit</span><span class="chip">PHPStan</span><span class="chip">TDD</span><span class="chip">Swagger</span></div></div>
       <div class="card skill-cat reveal"><h3>🗄️ Données</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">SQL Server</span><span class="chip">Oracle SQL</span><span class="chip">phpMyAdmin</span><span class="chip">JSON</span><span class="chip">Grafana</span></div></div>
@@ -374,151 +409,195 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem;border
   <div class="container">
     <div class="contact-box reveal">
       <h2>Travaillons ensemble 🚀</h2>
-      <p>Je recherche une mission de développement en intérim du <strong>20 juillet au 14 août</strong>. Une question, une opportunité ? N'hésitez pas à me contacter.</p>
+      <p>Actuellement en L3 Informatique, je suis ouvert aux opportunités : stage, alternance ou mission de développement. Une question ? N'hésitez pas à me contacter.</p>
       <div class="btns center">
-        <a href="/cdn-cgi/l/email-protection#9deff2fff4f3b3ebfce4eeeef8acafadadadddfaf0fcf4f1b3fef2f0" class="btn btn-primary">✉️ <span class="__cf_email__" data-cfemail="65170a070c0b4b13041c1616005457555555250208040c094b060a08">[email&#160;protected]</span></a>
-        <a href="https://github.com/robin-vaysse" target="_blank" class="btn btn-ghost">GitHub</a>
+        <a href="/cdn-cgi/l/email-protection#a0d2cfc2c9ce8ed6c1d9d3d3c59192909090e0c7cdc1c9cc8ec3cfcd" class="btn btn-primary">✉️ <span class="__cf_email__" data-cfemail="e99b868b8087c79f88909a9a8cd8dbd9d9d9a98e84888085c78a8684">[email&#160;protected]</span></a>
+        <a href="https://github.com/robin-vaysse" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
       </div>
     </div>
   </div>
 </section>
 
-<footer>© 2026 Robin Vaysse — BUT Informatique, IUT de Rodez</footer>
+<footer>© 2026 Robin Vaysse — L3 Informatique, INU Champollion · BUT Informatique, IUT de Rodez</footer>
 <button id="toTop" aria-label="Haut de page">↑</button>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="7437277b373ba4e42a40cce5-text/javascript">
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="8abed845ec13fd23267246d0-text/javascript">
+(function(){
+"use strict";
+
 /* ---------- Données projets ---------- */
-const projects=[
- {id:'doxallia',cat:'pro',emoji:'🏦',bg:'linear-gradient(135deg,#1e3a8a,#7c3aed)',date:'Avr. → Juin 2026',title:'Stage DOXALLIA — API C#',
-  short:'API de suivi de production et BFF pour une entreprise de gestion de documents bancaires.',
-  tags:['C#','API REST','BFF','SQL Server','Tests unitaires'],
-  context:"Stage de fin de 2ᵉ année dans une entreprise spécialisée dans la gestion de documents bancaires.",
+var projects = [
+ {id:"doxallia",cat:"pro",emoji:"🏦",bg:"linear-gradient(135deg,#1e3a8a,#7c3aed)",date:"Avr. → Juin 2026",title:"Stage DOXALLIA — API C#",
+  short:"API de suivi de production et BFF pour une entreprise de gestion de documents bancaires.",
+  tags:["C#","API REST","BFF","SQL Server","Tests unitaires"],
+  context:"Stage de fin de 2ᵉ année de BUT dans une entreprise spécialisée dans la gestion de documents bancaires.",
   tasks:["Développement d'une API en C# pour le suivi de production","Développement d'un BFF (Backend For Frontend) pour consommer l'API","Écriture de tests unitaires","Rédaction de la documentation","Travail sur une base SQL Server complexe"],
   links:[]},
- {id:'dolistats',cat:'web',emoji:'📊',bg:'linear-gradient(135deg,#0ea5e9,#14b8a6)',date:'Janv. → Mars 2026 · SAÉ S4',title:'DoliStats',
+ {id:"dolistats",cat:"web",emoji:"📊",bg:"linear-gradient(135deg,#0ea5e9,#14b8a6)",date:"Janv. → Mars 2026 · SAÉ S4",title:"DoliStats",
   short:"Application PHP d'analyse commerciale branchée sur l'API de l'ERP Dolibarr, avec graphiques Chart.js.",
-  tags:['PHP','MVC','YASMF','Chart.js','PHPUnit','PHPStan','Swagger'],
+  tags:["PHP","MVC","YASMF","Chart.js","PHPUnit","PHPStan","Swagger"],
   context:"Application destinée à des commerciaux utilisant Dolibarr, pour consulter et analyser leurs données commerciales.",
   tasks:["Découverte et exploitation de l'API Dolibarr (Swagger)","Développement de pages PHP en architecture MVC avec le framework YASMF","Feature de consultation du chiffre d'affaires","Graphiques interactifs avec Chart.js","Tests avec PHPUnit et analyse statique avec PHPStan","Intégration, déploiement en production (AlwaysData, FileZilla)","Participation au management et au suivi du projet (Gantt, Excel)"],
-  links:[{t:'GitHub',u:'https://github.com/Rodez-IUT/sae-s4-d-2025-2026-sae-s4-gd1-2025-2026'},{t:'Code',u:'https://drive.google.com/drive/u/1/folders/15afxLDrBAygM8ph0eUNlzUCsEEDT9N3N'},{t:'Dossier technique',u:'https://drive.google.com/drive/u/1/folders/1BHss0k0nfk8seQnqqP7KhEITk0J_YqTL'}]},
- {id:'minmax',cat:'algo',emoji:'🔴',bg:'linear-gradient(135deg,#dc2626,#facc15)',date:'2026 · SAÉ S4',title:'IA Puissance 4 — Min-Max',
+  links:[{t:"GitHub",u:"https://github.com/Rodez-IUT/sae-s4-d-2025-2026-sae-s4-gd1-2025-2026"},{t:"Code",u:"https://drive.google.com/drive/u/1/folders/15afxLDrBAygM8ph0eUNlzUCsEEDT9N3N"},{t:"Dossier technique",u:"https://drive.google.com/drive/u/1/folders/1BHss0k0nfk8seQnqqP7KhEITk0J_YqTL"}]},
+ {id:"minmax",cat:"algo",emoji:"🔴",bg:"linear-gradient(135deg,#dc2626,#facc15)",date:"2026 · SAÉ S4",title:"IA Puissance 4 — Min-Max",
   short:"« Que le meilleur gagne… » : algorithme Min-Max avec élagage alpha-bêta en Python.",
-  tags:['Python','Min-Max','Alpha-bêta','Mathématiques'],
+  tags:["Python","Min-Max","Alpha-bêta","Mathématiques"],
   context:"Projet de mathématiques : concevoir une IA capable de jouer au Puissance 4.",
   tasks:["Analyse mathématique de l'algorithme Min-Max","Parcours de l'arbre de jeu et optimisation alpha-bêta","Comparaison de plusieurs algorithmes de décision (temps d'exécution, % de victoire)"],
-  links:[{t:'Code',u:'https://drive.google.com/drive/u/1/folders/1w_BA2CO2It10UClMrSfItMXHpXwuYPXR'},{t:'Livrable maths',u:'https://docs.google.com/document/d/1on3nFw0XvqheokItpN5sBhyPAZmoVXbtSz2sUGgzoL0/edit?tab=t.0'}]},
- {id:'asso',cat:'web',emoji:'👥',bg:'linear-gradient(135deg,#16a34a,#0ea5e9)',date:'Déc. 2025 → Janv. 2026 · SAÉ S3',title:"Gestion d'adhérents d'association",
+  links:[{t:"Code",u:"https://drive.google.com/drive/u/1/folders/1w_BA2CO2It10UClMrSfItMXHpXwuYPXR"},{t:"Livrable maths",u:"https://docs.google.com/document/d/1on3nFw0XvqheokItpN5sBhyPAZmoVXbtSz2sUGgzoL0/edit?tab=t.0"}]},
+ {id:"asso",cat:"web",emoji:"👥",bg:"linear-gradient(135deg,#16a34a,#0ea5e9)",date:"Déc. 2025 → Janv. 2026 · SAÉ S3",title:"Gestion d'adhérents d'association",
   short:"Application web PHP/MySQL pour gérer les membres d'une association, avec génération de PDF.",
-  tags:['PHP','MySQL','Bootstrap','DomPDF','Composer','Scrum'],
+  tags:["PHP","MySQL","Bootstrap","DomPDF","Composer","Scrum"],
   context:"Application de gestion des adhérents d'une association, réalisée à partir d'un cahier des charges client.",
   tasks:["Rédaction de user stories, méthode Scrum","Conception et évolution de la base de données MySQL","Formulaires dynamiques et gestion des fichiers sur le serveur","Export de données et génération de fiches PDF (DomPDF)","Déploiement en ligne sur AlwaysData"],
-  links:[{t:'GitHub',u:'https://github.com/Rodez-IUT/2025-2026-but2-sae-s3-web-gd1'},{t:'Code',u:'https://drive.google.com/drive/u/1/folders/1kPWIkif0YBLK6tKe-_eTzgb6lvDDbSdD'},{t:'Projet',u:'https://drive.google.com/drive/folders/10WToTtNa0vFdaAlEoSp2nm26cIFYKafQ?usp=sharing'}]},
- {id:'aes',cat:'java',emoji:'⛑️',bg:'linear-gradient(135deg,#e11d48,#f97316)',date:'Oct. → Déc. 2025 · SAÉ S3',title:'AES — Entraînement au secourisme',
+  links:[{t:"GitHub",u:"https://github.com/Rodez-IUT/2025-2026-but2-sae-s3-web-gd1"},{t:"Code",u:"https://drive.google.com/drive/u/1/folders/1kPWIkif0YBLK6tKe-_eTzgb6lvDDbSdD"},{t:"Projet",u:"https://drive.google.com/drive/folders/10WToTtNa0vFdaAlEoSp2nm26cIFYKafQ?usp=sharing"}]},
+ {id:"aes",cat:"java",emoji:"⛑️",bg:"linear-gradient(135deg,#e11d48,#f97316)",date:"Oct. → Déc. 2025 · SAÉ S3",title:"AES — Entraînement au secourisme",
   short:"Jeu interactif JavaFX pour entretenir les connaissances des SST, avec transfert réseau chiffré.",
-  tags:['Java','JavaFX','SceneBuilder','JUnit','Réseau','Cryptographie','Figma'],
+  tags:["Java","JavaFX","SceneBuilder","JUnit","Réseau","Cryptographie","Figma"],
   context:"Jeu interactif pour aider les Sauveteurs Secouristes du Travail à entretenir leurs connaissances.",
   tasks:["Conception en MVC, maquettes Figma transposées en JavaFX","Programmation du modèle et de plusieurs contrôleurs","Algorithmes de transfert réseau (multi-thread) et sérialisation","Chiffrement des échanges : gestion des grands entiers et de l'overflow","Gestion des paramètres et fichiers JSON","Tests unitaires avec JUnit"],
-  links:[{t:'GitHub',u:'https://github.com/Rodez-IUT/2025-2026-but2-sae-s3-java-gd1'},{t:'Code',u:'https://drive.google.com/drive/u/1/folders/177xBd5nKlpYPMQU5_MQaTeo1R0M2eNNe'},{t:'Livrable cryptographie',u:'https://docs.google.com/document/d/1PzxwFiuw_-rjjhGtSYIA5Vj2Ga3DPhmiuegPNVgKTws/edit?tab=t.0'},{t:'Livrable réseau',u:'https://docs.google.com/document/d/1EILTr_C1sWjNqOczJPvIaBo1xJhSQseqVQLCDEJvN6k/edit?tab=t.0'}]}
+  links:[{t:"GitHub",u:"https://github.com/Rodez-IUT/2025-2026-but2-sae-s3-java-gd1"},{t:"Code",u:"https://drive.google.com/drive/u/1/folders/177xBd5nKlpYPMQU5_MQaTeo1R0M2eNNe"},{t:"Livrable cryptographie",u:"https://docs.google.com/document/d/1PzxwFiuw_-rjjhGtSYIA5Vj2Ga3DPhmiuegPNVgKTws/edit?tab=t.0"},{t:"Livrable réseau",u:"https://docs.google.com/document/d/1EILTr_C1sWjNqOczJPvIaBo1xJhSQseqVQLCDEJvN6k/edit?tab=t.0"}]}
 ];
-const grid=document.getElementById('projects');
-projects.forEach(p=>{
-  const el=document.createElement('div');
-  el.className='project reveal';el.dataset.cat=p.cat;
-  el.innerHTML=`<div class="p-head" style="background:${p.bg}">${p.emoji}</div>
-  <div class="p-body"><div class="p-date">${p.date}</div><h3>${p.title}</h3><p>${p.short}</p>
-  <div class="tags">${p.tags.slice(0,5).map(t=>`<span class="tag">${t}</span>`).join('')}</div>
-  <div class="p-more">Voir le détail →</div></div>`;
-  el.onclick=()=>openModal(p);
+
+var grid = document.getElementById("projects");
+projects.forEach(function(p){
+  var el = document.createElement("div");
+  el.className = "project reveal";
+  el.dataset.cat = p.cat;
+  el.innerHTML =
+    '<div class="p-head" style="background:' + p.bg + '">' + p.emoji + '</div>' +
+    '<div class="p-body"><div class="p-date">' + p.date + '</div><h3>' + p.title + '</h3><p>' + p.short + '</p>' +
+    '<div class="tags">' + p.tags.slice(0,5).map(function(t){return '<span class="tag">' + t + '</span>';}).join("") + '</div>' +
+    '<div class="p-more">Voir le détail →</div></div>';
+  el.addEventListener("click", function(){ openModal(p); });
   grid.appendChild(el);
 });
-document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');
-  document.querySelectorAll('.project').forEach(p=>p.classList.toggle('hide',b.dataset.f!=='all'&&p.dataset.cat!==b.dataset.f));
+
+document.querySelectorAll(".filter").forEach(function(b){
+  b.addEventListener("click", function(){
+    document.querySelectorAll(".filter").forEach(function(x){ x.classList.remove("active"); });
+    b.classList.add("active");
+    document.querySelectorAll(".project").forEach(function(p){
+      p.classList.toggle("hide", b.dataset.f !== "all" && p.dataset.cat !== b.dataset.f);
+    });
+  });
 });
-const modalBg=document.getElementById('modalBg'),modal=document.getElementById('modal');
+
+var modalBg = document.getElementById("modalBg"), modal = document.getElementById("modal");
 function openModal(p){
-  modal.innerHTML=`<button class="modal-close" onclick="closeModal()">×</button>
-  <div class="p-date">${p.date}</div><h2>${p.emoji} ${p.title}</h2>
-  <p style="color:var(--muted);margin-top:10px">${p.context}</p>
-  <h4>Ce que j'ai réalisé</h4><ul>${p.tasks.map(t=>`<li>${t}</li>`).join('')}</ul>
-  <h4>Technologies</h4><div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
-  ${p.links.length?`<div class="links">${p.links.map(l=>`<a class="btn btn-ghost" href="${l.u}" target="_blank">${l.t} ↗</a>`).join('')}</div>`:''}`;
-  modalBg.classList.add('open');document.body.style.overflow='hidden';
+  var linksHtml = p.links.length
+    ? '<div class="links">' + p.links.map(function(l){ return '<a class="btn btn-ghost" href="' + l.u + '" target="_blank" rel="noopener">' + l.t + ' ↗</a>'; }).join("") + '</div>'
+    : "";
+  modal.innerHTML =
+    '<button class="modal-close" id="modalClose" aria-label="Fermer">×</button>' +
+    '<div class="p-date">' + p.date + '</div><h2>' + p.emoji + ' ' + p.title + '</h2>' +
+    '<p style="color:var(--muted);margin-top:10px">' + p.context + '</p>' +
+    '<h4>Ce que j\u2019ai réalisé</h4><ul>' + p.tasks.map(function(t){ return '<li>' + t + '</li>'; }).join("") + '</ul>' +
+    '<h4>Technologies</h4><div class="tags">' + p.tags.map(function(t){ return '<span class="tag">' + t + '</span>'; }).join("") + '</div>' +
+    linksHtml;
+  document.getElementById("modalClose").addEventListener("click", closeModal);
+  modalBg.classList.add("open");
+  document.body.style.overflow = "hidden";
 }
-function closeModal(){modalBg.classList.remove('open');document.body.style.overflow=''}
-modalBg.onclick=e=>{if(e.target===modalBg)closeModal()};
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+function closeModal(){ modalBg.classList.remove("open"); document.body.style.overflow = ""; }
+modalBg.addEventListener("click", function(e){ if(e.target === modalBg) closeModal(); });
+document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModal(); });
 
 /* ---------- Compétences BUT ---------- */
-const comps=[
- {n:'Réaliser',full:'Développer des applications informatiques simples',col:'var(--c1)',acs:[
-  ['Implémenter des conceptions simples','ok',"Deux applications dans deux langages (Java et PHP), reprise et évolution de code existant, intégration en équipe.","Travail dans une architecture MVC avec le framework YASMF : séparation contrôleurs / services / vues."],
-  ['Élaborer des conceptions simples','ok',"Réflexion sur la base de données du projet web et sur le fonctionnement des transferts réseau en Java.","Adaptation de parties du projet au framework YASMF et répartition des responsabilités dans le code."],
-  ['Faire des essais et évaluer leurs résultats','ok',"Tests manuels et automatiques avec JUnit, nombreux tests des fonctionnalités web.","Tests avec PHPUnit et analyse statique avec PHPStan ; capable de mettre en place des jeux de tests complets et de coder en TDD."],
-  ['Développer des interfaces utilisateurs','part',"Vues Java et pages web de gestion des adhérents : organisation, lisibilité des formulaires, ergonomie.","Interface web responsive de consultation de données commerciales avec graphiques Chart.js."]]},
- {n:'Optimiser',full:'Appréhender et construire des algorithmes',col:'var(--c2)',acs:[
-  ['Analyser un problème avec méthode','ok',"Découpage de problèmes techniques en sous-parties : réseau, chiffrement, sérialisation, paramètres.","Analyse mathématique de l'algorithme Min-Max pour le Puissance 4."],
-  ['Comparer des algorithmes','part',"—","Comparaison de plusieurs algorithmes Min-Max (temps d'exécution, pourcentage de victoire)."],
-  ['Expérimenter la compilation et les représentations bas niveau','ok',"Types de données et leurs limites, overflow, grands entiers, contraintes de sérialisation et de formats de stockage.","—"],
-  ['Formaliser et mettre en œuvre des outils mathématiques','ok',"Algorithmes de chiffrement en Java avec gestion de grandes valeurs.","Parcours d'arbre et élagage alpha-bêta dans l'algorithme Min-Max en Python."]]},
- {n:'Administrer',full:'Installer et configurer un poste de travail',col:'var(--c3)',acs:[
-  ['Identifier les composants d\'un système numérique','ok',"Compréhension des couches logicielles via le réseau, les paramètres et la sérialisation.","Outils de développement, de tests, d'hébergement et de déploiement."],
-  ['Utiliser un système multitâche / multi-utilisateur','ok',"Échanges réseau multi-thread entre plusieurs machines, application web multi-utilisateurs.","Contexte avec droits et usages variant selon les utilisateurs."],
-  ['Installer et configurer OS et outils de développement','ok',"Composer, génération de PDF, PHPStorm, publication du site.","Framework, outils de tests, analyse statique, hébergement."],
-  ['Configurer un poste dans un réseau d\'entreprise','ok',"Aspects réseau du projet Java et mise en ligne du projet web.","—"]]},
- {n:'Gérer',full:'Concevoir et mettre en place une base de données',col:'var(--c4)',acs:[
-  ['Mettre à jour et interroger une BD relationnelle','ok',"Conception, stockage et exploitation des données du projet de gestion d'adhérents.","Logique de structuration et d'exploitation des données (JSON, API)."],
-  ['Visualiser des données','ok',"Affichage clair des informations dans les pages de gestion.","Graphiques Chart.js pour rendre les données commerciales lisibles et utiles."],
-  ['Concevoir une BD à partir d\'un cahier des charges','ok',"Conception et évolution de la base du projet web sur une grande partie de la SAÉ.","Renforcé pendant le stage avec une base SQL Server complexe."]]},
- {n:'Conduire',full:'Identifier les besoins métiers des clients et utilisateurs',col:'var(--c5)',acs:[
-  ['Appréhender les besoins du client et de l\'utilisateur','ok',"Deux logiques métiers différentes : formation au secourisme et gestion d'association.","Application pour des commerciaux utilisant Dolibarr : comprendre l'usage concret des données."],
-  ['Mettre en place les outils de gestion de projet','ok',"Suivi de projet, binômes, réunions et échanges réguliers.","Excel, Gantt et rôle plus important dans le management et le suivi."],
-  ['Identifier les acteurs et les phases d\'un cycle de développement','ok',"Conception, développement, intégration, tests et correction.","Étude préalable, intégration du framework, tests, déploiement, ajustements client."]]},
- {n:'Collaborer',full:'Identifier ses aptitudes pour travailler dans une équipe',col:'var(--c6)',acs:[
-  ['Appréhender l\'écosystème numérique','ok',"Projet Java (réseau) et projet web (BD, hébergement, utilisateurs).","ERP, données métier, qualité logicielle et déploiement web."],
-  ['Découvrir les aptitudes selon les secteurs','ok',"Logique technique et réseau d'un côté, données et interface web de l'autre.","Importance de l'intégration, de la qualité et de la compréhension métier."],
-  ['Identifier les rôles dans une équipe pluridisciplinaire','ok',"Positionnement sur les parties techniques, différents rôles d'un projet Agile.","Place plus importante dans le suivi du projet et vision d'ensemble."],
-  ['Acquérir les compétences interpersonnelles','ok',"Binômes, Code With Me, relecture du travail des autres, nombreuses intégrations.","Participation au management, à l'intégration et au suivi du groupe."]]}
+var comps = [
+ {n:"Réaliser",full:"Développer des applications informatiques simples",col:"var(--c1)",acs:[
+  ["Implémenter des conceptions simples","ok","Deux applications dans deux langages (Java et PHP), reprise et évolution de code existant, intégration en équipe.","Travail dans une architecture MVC avec le framework YASMF : séparation contrôleurs / services / vues."],
+  ["Élaborer des conceptions simples","ok","Réflexion sur la base de données du projet web et sur le fonctionnement des transferts réseau en Java.","Adaptation de parties du projet au framework YASMF et répartition des responsabilités dans le code."],
+  ["Faire des essais et évaluer leurs résultats","ok","Tests manuels et automatiques avec JUnit, nombreux tests des fonctionnalités web.","Tests avec PHPUnit et analyse statique avec PHPStan ; capable de mettre en place des jeux de tests complets et de coder en TDD."],
+  ["Développer des interfaces utilisateurs","part","Vues Java et pages web de gestion des adhérents : organisation, lisibilité des formulaires, ergonomie.","Interface web responsive de consultation de données commerciales avec graphiques Chart.js."]]},
+ {n:"Optimiser",full:"Appréhender et construire des algorithmes",col:"var(--c2)",acs:[
+  ["Analyser un problème avec méthode","ok","Découpage de problèmes techniques en sous-parties : réseau, chiffrement, sérialisation, paramètres.","Analyse mathématique de l'algorithme Min-Max pour le Puissance 4."],
+  ["Comparer des algorithmes","part","","Comparaison de plusieurs algorithmes Min-Max (temps d'exécution, pourcentage de victoire)."],
+  ["Expérimenter la compilation et les représentations bas niveau","ok","Types de données et leurs limites, overflow, grands entiers, contraintes de sérialisation et de formats de stockage.",""],
+  ["Formaliser et mettre en œuvre des outils mathématiques","ok","Algorithmes de chiffrement en Java avec gestion de grandes valeurs.","Parcours d'arbre et élagage alpha-bêta dans l'algorithme Min-Max en Python."]]},
+ {n:"Administrer",full:"Installer et configurer un poste de travail",col:"var(--c3)",acs:[
+  ["Identifier les composants d'un système numérique","ok","Compréhension des couches logicielles via le réseau, les paramètres et la sérialisation.","Outils de développement, de tests, d'hébergement et de déploiement."],
+  ["Utiliser un système multitâche / multi-utilisateur","ok","Échanges réseau multi-thread entre plusieurs machines, application web multi-utilisateurs.","Contexte avec droits et usages variant selon les utilisateurs."],
+  ["Installer et configurer OS et outils de développement","ok","Composer, génération de PDF, PHPStorm, publication du site.","Framework, outils de tests, analyse statique, hébergement."],
+  ["Configurer un poste dans un réseau d'entreprise","ok","Aspects réseau du projet Java et mise en ligne du projet web.",""]]},
+ {n:"Gérer",full:"Concevoir et mettre en place une base de données",col:"var(--c4)",acs:[
+  ["Mettre à jour et interroger une BD relationnelle","ok","Conception, stockage et exploitation des données du projet de gestion d'adhérents.","Logique de structuration et d'exploitation des données (JSON, API)."],
+  ["Visualiser des données","ok","Affichage clair des informations dans les pages de gestion.","Graphiques Chart.js pour rendre les données commerciales lisibles et utiles."],
+  ["Concevoir une BD à partir d'un cahier des charges","ok","Conception et évolution de la base du projet web sur une grande partie de la SAÉ.","Renforcé pendant le stage avec une base SQL Server complexe."]]},
+ {n:"Conduire",full:"Identifier les besoins métiers des clients et utilisateurs",col:"var(--c5)",acs:[
+  ["Appréhender les besoins du client et de l'utilisateur","ok","Deux logiques métiers différentes : formation au secourisme et gestion d'association.","Application pour des commerciaux utilisant Dolibarr : comprendre l'usage concret des données."],
+  ["Mettre en place les outils de gestion de projet","ok","Suivi de projet, binômes, réunions et échanges réguliers.","Excel, Gantt et rôle plus important dans le management et le suivi."],
+  ["Identifier les acteurs et les phases d'un cycle de développement","ok","Conception, développement, intégration, tests et correction.","Étude préalable, intégration du framework, tests, déploiement, ajustements client."]]},
+ {n:"Collaborer",full:"Identifier ses aptitudes pour travailler dans une équipe",col:"var(--c6)",acs:[
+  ["Appréhender l'écosystème numérique","ok","Projet Java (réseau) et projet web (BD, hébergement, utilisateurs).","ERP, données métier, qualité logicielle et déploiement web."],
+  ["Découvrir les aptitudes selon les secteurs","ok","Logique technique et réseau d'un côté, données et interface web de l'autre.","Importance de l'intégration, de la qualité et de la compréhension métier."],
+  ["Identifier les rôles dans une équipe pluridisciplinaire","ok","Positionnement sur les parties techniques, différents rôles d'un projet Agile.","Place plus importante dans le suivi du projet et vision d'ensemble."],
+  ["Acquérir les compétences interpersonnelles","ok","Binômes, Code With Me, relecture du travail des autres, nombreuses intégrations.","Participation au management, à l'intégration et au suivi du groupe."]]}
 ];
-const tabs=document.getElementById('compTabs'),panels=document.getElementById('compPanels');
-comps.forEach((c,i)=>{
-  const ok=c.acs.filter(a=>a[1]==='ok').length,pct=Math.round((ok+c.acs.filter(a=>a[1]==='part').length*.5)/c.acs.length*100);
-  const t=document.createElement('button');t.className='comp-tab'+(i===0?' active':'');t.style.setProperty('--cc',c.col);
-  t.innerHTML=`<i style="background:${c.col}"></i>C${i+1} · ${c.n}`;t.onclick=()=>showComp(i);tabs.appendChild(t);
-  const p=document.createElement('div');p.className='comp-panel'+(i===0?' active':'');p.style.setProperty('--cc',c.col);
-  const circ=2*Math.PI*38;
-  p.innerHTML=`<div class="comp-head"><div><div class="p-date" style="color:${c.col}">Compétence ${i+1} — ${c.n}</div><h3>${c.full}</h3>
-  <p style="color:var(--muted)">${ok}/${c.acs.length} apprentissages critiques acquis selon mon autoévaluation</p></div>
-  <div class="ring"><svg width="90" height="90"><circle cx="45" cy="45" r="38" stroke="#24304a" stroke-width="7" fill="none"/>
-  <circle cx="45" cy="45" r="38" stroke="${c.col}" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${circ*(1-pct/100)}"/></svg><b>${pct}%</b></div></div>
-  <div class="ac-list">${c.acs.map((a,j)=>`<div class="ac"><div class="ac-top"><h5><small>AC${j+1}</small>${a[0]}</h5>
-  <span class="lvl ${a[1]}">${a[1]==='ok'?'✓ Acquis':'◐ Partiel'}</span></div>
-  <div class="ac-detail"><div>${a[2]!=='—'?`<p><strong>S3 :</strong> ${a[2]}</p>`:''}${a[3]!=='—'?`<p><strong>S4 :</strong> ${a[3]}</p>`:''}</div></div></div>`).join('')}</div>`;
+
+var tabs = document.getElementById("compTabs"), panels = document.getElementById("compPanels");
+var circ = 2 * Math.PI * 38;
+comps.forEach(function(c, i){
+  var ok = c.acs.filter(function(a){ return a[1] === "ok"; }).length;
+  var part = c.acs.filter(function(a){ return a[1] === "part"; }).length;
+  var pct = Math.round((ok + part * 0.5) / c.acs.length * 100);
+
+  var t = document.createElement("button");
+  t.className = "comp-tab" + (i === 0 ? " active" : "");
+  t.style.setProperty("--cc", c.col);
+  t.innerHTML = '<i style="background:' + c.col + '"></i>C' + (i+1) + ' · ' + c.n;
+  t.addEventListener("click", function(){ showComp(i); });
+  tabs.appendChild(t);
+
+  var p = document.createElement("div");
+  p.className = "comp-panel" + (i === 0 ? " active" : "");
+  p.style.setProperty("--cc", c.col);
+  var acsHtml = c.acs.map(function(a, j){
+    var s3 = a[2] ? '<p><strong>S3 :</strong> ' + a[2] + '</p>' : "";
+    var s4 = a[3] ? '<p><strong>S4 :</strong> ' + a[3] + '</p>' : "";
+    return '<div class="ac"><div class="ac-top"><h5><small>AC' + (j+1) + '</small>' + a[0] + '</h5>' +
+      '<span class="lvl ' + a[1] + '">' + (a[1] === "ok" ? "✓ Acquis" : "◐ Partiel") + '</span></div>' +
+      '<div class="ac-detail"><div>' + s3 + s4 + '</div></div></div>';
+  }).join("");
+  p.innerHTML =
+    '<div class="comp-head"><div><div class="p-date" style="color:' + c.col + '">Compétence ' + (i+1) + ' — ' + c.n + '</div><h3>' + c.full + '</h3>' +
+    '<p style="color:var(--muted)">' + ok + '/' + c.acs.length + ' apprentissages critiques acquis selon mon autoévaluation</p></div>' +
+    '<div class="ring"><svg width="90" height="90"><circle cx="45" cy="45" r="38" stroke="#24304a" stroke-width="7" fill="none"/>' +
+    '<circle cx="45" cy="45" r="38" stroke="' + c.col + '" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="' + circ + '" stroke-dashoffset="' + (circ * (1 - pct/100)) + '"/></svg><b>' + pct + '%</b></div></div>' +
+    '<div class="ac-list">' + acsHtml + '</div>';
   panels.appendChild(p);
 });
 function showComp(i){
-  document.querySelectorAll('.comp-tab').forEach((t,k)=>t.classList.toggle('active',k===i));
-  document.querySelectorAll('.comp-panel').forEach((p,k)=>p.classList.toggle('active',k===i));
+  document.querySelectorAll(".comp-tab").forEach(function(t, k){ t.classList.toggle("active", k === i); });
+  document.querySelectorAll(".comp-panel").forEach(function(p, k){ p.classList.toggle("active", k === i); });
 }
-panels.addEventListener('click',e=>{const a=e.target.closest('.ac');if(a)a.classList.toggle('open')});
+panels.addEventListener("click", function(e){ var a = e.target.closest(".ac"); if(a) a.classList.toggle("open"); });
 
-/* ---------- Typed text ---------- */
-const words=['Développeur Java & JavaFX','Développeur Web PHP / MVC','Développeur API C#','Passionné d\'algorithmique','Futur pro du Management du SI'];
-let wi=0,ci=0,del=false;const typed=document.getElementById('typed');
-(function type(){
-  const w=words[wi];typed.textContent=w.slice(0,ci);
-  if(!del&&ci<w.length)ci++;else if(del&&ci>0)ci--;else{del=!del;if(!del)wi=(wi+1)%words.length;setTimeout(type,del?1400:300);return}
-  setTimeout(type,del?40:75);
-})();
+/* ---------- Texte animé ---------- */
+var words = ["Étudiant en L3 Informatique","Développeur Java & JavaFX","Développeur Web PHP / MVC","Développeur API C#","Passionné d'algorithmique"];
+var wi = 0, ci = 0, del = false, typed = document.getElementById("typed");
+function type(){
+  var w = words[wi];
+  typed.textContent = w.slice(0, ci);
+  if(!del && ci < w.length){ ci++; }
+  else if(del && ci > 0){ ci--; }
+  else {
+    del = !del;
+    if(!del){ wi = (wi + 1) % words.length; }
+    setTimeout(type, del ? 1400 : 300);
+    return;
+  }
+  setTimeout(type, del ? 40 : 75);
+}
+ci = 0; type();
 
 /* ---------- Terminal ---------- */
-const lines=[
+var lines = [
  '<span class="c">// robin.json</span>',
  '<span class="p">{</span>',
  '  <span class="k">"nom"</span>: <span class="s">"Robin Vaysse"</span>,',
- '  <span class="k">"age"</span>: <span class="s">19</span>,',
- '  <span class="k">"formation"</span>: <span class="s">"BUT Info — IUT Rodez"</span>,',
- '  <span class="k">"parcours"</span>: <span class="s">"Management du SI"</span>,',
+ '  <span class="k">"formation"</span>: <span class="s">"L3 Info — INU Champollion"</span>,',
+ '  <span class="k">"avant"</span>: <span class="s">"BUT Info — IUT Rodez"</span>,',
  '  <span class="k">"stack"</span>: [<span class="s">"Java"</span>, <span class="s">"PHP"</span>, <span class="s">"C#"</span>, <span class="s">"Python"</span>, <span class="s">"SQL"</span>],',
  '  <span class="k">"methodes"</span>: [<span class="s">"Scrum"</span>, <span class="s">"MVC"</span>, <span class="s">"TDD"</span>],',
  '  <span class="k">"stage"</span>: <span class="s">"DOXALLIA — API C#"</span>,',
@@ -526,42 +605,90 @@ const lines=[
  '<span class="p">}</span>',
  '<span class="c">$</span> <span class="s">▍</span>'
 ];
-const term=document.getElementById('term');let li=0;
-(function addLine(){if(li<lines.length){term.innerHTML+=lines[li++]+'<br>';setTimeout(addLine,170)}})();
+var term = document.getElementById("term"), li = 0;
+function addLine(){
+  if(li < lines.length){ term.innerHTML += lines[li++] + "<br>"; setTimeout(addLine, 170); }
+}
+addLine();
 
-/* ---------- Reveal + counters ---------- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{
-  if(e.isIntersecting){e.target.classList.add('visible');
-    e.target.querySelectorAll('[data-count]').forEach(n=>{const t=+n.dataset.count;let v=0;const s=setInterval(()=>{v++;n.textContent=v+(t>=20&&v===t?'+':'');if(v>=t)clearInterval(s)},60)});
-    io.unobserve(e.target)}
-}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* ---------- Apparition + compteurs ---------- */
+function animateCounters(root){
+  root.querySelectorAll("[data-count]").forEach(function(n){
+    var target = +n.dataset.count, v = 0;
+    var s = setInterval(function(){
+      v++;
+      n.textContent = v + (target >= 20 && v === target ? "+" : "");
+      if(v >= target) clearInterval(s);
+    }, 60);
+  });
+}
+var reveals = document.querySelectorAll(".reveal");
+if("IntersectionObserver" in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add("visible");
+        animateCounters(e.target);
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.12});
+  reveals.forEach(function(el){ io.observe(el); });
+} else {
+  reveals.forEach(function(el){ el.classList.add("visible"); });
+}
 
-/* ---------- Nav ---------- */
-const nav=document.getElementById('nav'),toTop=document.getElementById('toTop');
-const secs=[...document.querySelectorAll('section[id]')],links=document.querySelectorAll('.nav-links a');
-window.addEventListener('scroll',()=>{
-  nav.classList.toggle('scrolled',scrollY>30);toTop.classList.toggle('show',scrollY>600);
-  let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-150)cur=s.id});
-  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+/* ---------- Navigation ---------- */
+var nav = document.getElementById("nav"), toTop = document.getElementById("toTop");
+var secs = Array.prototype.slice.call(document.querySelectorAll("section[id]"));
+var links = document.querySelectorAll(".nav-links a");
+window.addEventListener("scroll", function(){
+  nav.classList.toggle("scrolled", window.scrollY > 30);
+  toTop.classList.toggle("show", window.scrollY > 600);
+  var cur = "";
+  secs.forEach(function(s){ if(window.scrollY >= s.offsetTop - 150) cur = s.id; });
+  links.forEach(function(a){ a.classList.toggle("active", a.getAttribute("href") === "#" + cur); });
 });
-toTop.onclick=()=>scrollTo({top:0});
-const navLinks=document.getElementById('navLinks');
-document.getElementById('burger').onclick=()=>navLinks.classList.toggle('open');
-links.forEach(a=>a.onclick=()=>navLinks.classList.remove('open'));
+toTop.addEventListener("click", function(){ window.scrollTo({top:0}); });
+var navLinks = document.getElementById("navLinks");
+document.getElementById("burger").addEventListener("click", function(){ navLinks.classList.toggle("open"); });
+links.forEach(function(a){ a.addEventListener("click", function(){ navLinks.classList.remove("open"); }); });
 
-/* ---------- Background particles ---------- */
-const cv=document.getElementById('bg-canvas'),ctx=cv.getContext('2d');let pts=[];
-function resize(){cv.width=innerWidth;cv.height=innerHeight;pts=Array.from({length:Math.min(70,innerWidth/18)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
-resize();addEventListener('resize',resize);
-(function draw(){
-  ctx.clearRect(0,0,cv.width,cv.height);
-  pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>cv.width)p.vx*=-1;if(p.y<0||p.y>cv.height)p.vy*=-1;
-    ctx.fillStyle='rgba(56,189,248,.6)';ctx.beginPath();ctx.arc(p.x,p.y,1.6,0,7);ctx.fill()});
-  for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);
-    if(d<130){ctx.strokeStyle=`rgba(167,139,250,${.15*(1-d/130)})`;ctx.beginPath();ctx.moveTo(pts[i].x,pts[i].y);ctx.lineTo(pts[j].x,pts[j].y);ctx.stroke()}}
+/* ---------- Fond animé ---------- */
+var cv = document.getElementById("bg-canvas"), ctx = cv.getContext("2d"), pts = [];
+function resize(){
+  cv.width = window.innerWidth; cv.height = window.innerHeight;
+  var n = Math.min(70, Math.floor(window.innerWidth / 18));
+  pts = [];
+  for(var i = 0; i < n; i++){
+    pts.push({x:Math.random()*cv.width, y:Math.random()*cv.height, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35});
+  }
+}
+resize();
+window.addEventListener("resize", resize);
+function draw(){
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  pts.forEach(function(p){
+    p.x += p.vx; p.y += p.vy;
+    if(p.x < 0 || p.x > cv.width) p.vx *= -1;
+    if(p.y < 0 || p.y > cv.height) p.vy *= -1;
+    ctx.fillStyle = "rgba(56,189,248,.6)";
+    ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0,7); ctx.fill();
+  });
+  for(var i = 0; i < pts.length; i++){
+    for(var j = i + 1; j < pts.length; j++){
+      var d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+      if(d < 130){
+        ctx.strokeStyle = "rgba(167,139,250," + (0.15 * (1 - d/130)) + ")";
+        ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke();
+      }
+    }
+  }
   requestAnimationFrame(draw);
+}
+draw();
+
 })();
 </script>
-<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="7437277b373ba4e42a40cce5-|49" defer></script></body>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="8abed845ec13fd23267246d0-|49" defer></script></body>
 </html>
